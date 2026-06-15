@@ -1,0 +1,6 @@
+[submodule "open-bsp-api"]
+	path = open-bsp-api
+	url = git@github.com:jolimensportal/open-bsp-api.git
+[submodule "open-bsp-ui"]
+	path = open-bsp-ui
+	url = git@github.com:jolimensportal/open-bsp-ui.git
